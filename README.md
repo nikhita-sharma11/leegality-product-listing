@@ -2,7 +2,7 @@
 
 A React app built on the [DummyJSON products API](https://dummyjson.com/docs/products).
 
-**Demo:** _add the deployed URL here_
+**Demo:** https://leegality-product-listing-three.vercel.app
 
 ## Setup
 
