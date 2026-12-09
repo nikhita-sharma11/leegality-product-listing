@@ -182,4 +182,11 @@ describe('app', () => {
 
     expect(router.state.location.pathname).toBe('/')
   })
+
+  it('redirects /product without an id to the listing', async () => {
+    const { router } = open('/product')
+
+    expect(await screen.findByText('20 products')).toBeInTheDocument()
+    expect(router.state.location.pathname).toBe('/')
+  })
 })
